@@ -1,8 +1,10 @@
 /* This is a guess game created while following                         */
 /* the Rust Book's second chapter                                       */
+
 /* Things got out of hand and now my family likes playing this game...  */
 /* So now it is on GitHub and I will keep extending it when I can to    */
 /* learn more Rust!                                                     */
+
 use std::io;
 use std::thread;
 use rand;
